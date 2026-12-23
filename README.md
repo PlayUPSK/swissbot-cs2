@@ -24,12 +24,12 @@ This repository holds public reference material for organisers: a tournament ser
 | Pauses | Tactical timeouts and technical pauses counted for each team, halftime hold. |
 | Admin control | Live control page for every match, one-click round restore, server migration, forfeits, RCON console, chat and server logs, alerts. |
 | Map veto | Veto rooms for every common format, coin flip or fixed starter, turn timers. The match starts from the veto result. |
-| Seasons | One match preset for the whole event, Discord notifications. |
+| Seasons | Swiss, elimination, GSL and round robin stages with automatic progression, one match preset for the whole event, Discord notifications. |
 | Teams | Rosters, logos, roster import. |
 | Servers | Bring your own servers, LAN ready with no tunnels, a password per match, CSTV. |
 | Data | Match statistics and advanced metrics as rounds are played. |
 
-Enterprise partners also get team registration, Swiss, elimination, GSL and round robin stages with automatic progression, leaderboards, coach tablets, server configs, the SwissBot server plugin (demo upload, in-game roster enforcement, team avatars, network monitoring), a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
+Enterprise partners also get team registration, leaderboards, coach tablets, server configs, the SwissBot server plugin (demo upload, in-game roster enforcement, team avatars, network monitoring), a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
 
 ## Used by
 
@@ -45,7 +45,7 @@ StarLadder (Budapest Major 2025), CCT, NODWIN Gaming, Elisa Esports, Relog Media
 | Install | Panel, bot and database | Framework and plugin on every server | — | Nothing; add servers by RCON |
 | BO3 and BO5 | BO3, next map loads by itself. No BO5 | One config per match | — | Next map loads by itself |
 | Map veto | In the game chat | In the game chat | — | Veto rooms that start the match |
-| Brackets | None of its own, works with Toornament | Separate tool | — | For enterprise partners |
+| Brackets | None of its own, works with Toornament | Separate tool | — | Built in |
 | Price | Free, self-hosted | Free, open source | Free | €3 per map |
 
 More detail in [docs/comparison.md](docs/comparison.md).

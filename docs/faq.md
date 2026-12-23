@@ -1,7 +1,7 @@
 # FAQ
 
 **What is SwissBot?**
-A Counter-Strike 2 tournament platform. It runs matches on the organiser's own servers and automates map veto, pauses, round backups and statistics. Enterprise partners also get brackets and team registration.
+A Counter-Strike 2 tournament platform. It runs matches on the organiser's own servers and automates brackets, map veto, pauses, round backups and statistics. Enterprise partners also get team registration.
 
 **Who uses it?**
 Tier 1 and tier 2 European tournament organisers, for three years. It was used at the Budapest Major 2025. Organisers include StarLadder, CCT, NODWIN Gaming, Elisa Esports, Relog Media, PLAYzone, Y-Games and Tatry Play.
