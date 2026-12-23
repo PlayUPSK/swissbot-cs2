@@ -20,7 +20,7 @@ Both are whole platforms with brackets, map veto and matches, and you host them 
 
 ## SwissBot
 
-SwissBot is a hosted tournament platform. You add your own servers by RCON and save a match preset, and every new match and its veto room start from it. SwissBot then runs the whole series. Nothing to install or host. Brackets are built in. Team registration is for enterprise partners.
+SwissBot is a hosted tournament platform. You add your own servers by RCON and save a match preset, and every new match and its veto room start from it. SwissBot then runs the whole series. Nothing to install or host. Brackets and team registration are built in.
 
 ## Side by side
 
