@@ -16,7 +16,7 @@ eBot is an open-source match bot with a web panel, the default for CS:GO leagues
 
 ## 5Stack and Auto Tournament
 
-Both are whole platforms with brackets, map veto and matches, and you host them yourself. 5Stack is free to run for any purpose, though [most of it is not open source](https://docs.5stack.gg/license). Auto Tournament is free for non-commercial use, and [commercial use needs a paid licence](https://autotournament.gg/pricing). Checked on 23 December 2026.
+Both are whole platforms with brackets, map veto and matches, and you host them yourself. 5Stack is free to run for your own events, but [most of it is not open source](https://docs.5stack.gg/license) and you may not offer it to others as a hosted service. Auto Tournament is free for non-commercial use, and [commercial use needs a paid licence](https://autotournament.gg/pricing). Checked on 23 December 2026.
 
 ## SwissBot
 
