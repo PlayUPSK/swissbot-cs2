@@ -1,19 +1,19 @@
-# SwissBot
+# SwissBot: CS2 tournament automation and eBot replacement
 
-**Counter-Strike 2 tournament automation on your own servers.** SwissBot is a hosted platform that runs CS2 matches on the servers an organiser already has, online or on LAN, from map veto to the final round.
+SwissBot is a hosted platform that runs CS2 matches on the servers an organiser already has, online or on LAN, from map veto to the final round. Your game servers stay yours, and there is no panel or database to install.
 
 It is the modern eBot replacement. Tier 1 and tier 2 European tournament organisers have run their events on it for three years, and it was used at the Budapest Major 2025.
 
 - Website: https://swissbot.eu
-- Public access: opens soon at €3 per map. [Join the waitlist](https://swissbot.eu/#waitlist)
+- Public access: opens on 1 February 2027 at €3 per map. [Join the waitlist](https://swissbot.eu/#waitlist)
 - Made by [PlayUP](https://playup.sk), Slovakia
 
-This repository holds public reference material for organisers: a tournament server config, server requirements, and a comparison with eBot, MatchZy and Get5. SwissBot itself is closed source and hosted; there is nothing to install from here.
+This repository holds public reference material for organisers: a tournament server config, server requirements, and a comparison with eBot, MatchZy, 5Stack and Auto Tournament. SwissBot itself is closed source and hosted; there is nothing to install from here.
 
 ## How it works
 
 1. **Connect your servers.** Add your CS2 servers to the panel with their RCON details. They stay yours, in your data centre or at your venue.
-2. **Build the season.** Add teams, pick a format and a match preset. SwissBot creates the matches and the veto rooms from it.
+2. **Build the season.** Add teams and save a match preset. Every new match and its veto room start from it.
 3. **Run match day.** Series run on their own, from knife round to final score. Admins step in only for real problems, with round backups one click away.
 
 ## What it automates
@@ -24,12 +24,12 @@ This repository holds public reference material for organisers: a tournament ser
 | Pauses | Tactical timeouts and technical pauses counted for each team, halftime hold. |
 | Admin control | Live control page for every match, one-click round restore, server migration, forfeits, RCON console, chat and server logs, alerts. |
 | Map veto | Veto rooms for every common format, coin flip or fixed starter, turn timers. The match starts from the veto result. |
-| Seasons | Swiss, elimination, GSL and round robin stages with automatic progression, team registration, Discord notifications. |
-| Teams | Rosters, logos, player profiles, roster import. |
-| Servers | Bring your own servers, LAN ready with no tunnels, server configs, a password per match, CSTV. |
-| Data | Match statistics, advanced metrics and leaderboards as rounds are played. |
+| Seasons | One match preset for the whole event, Discord notifications. |
+| Teams | Rosters, logos, roster import. |
+| Servers | Bring your own servers, LAN ready with no tunnels, a password per match, CSTV. |
+| Data | Match statistics and advanced metrics as rounds are played. |
 
-Enterprise partners also get the SwissBot server plugin (demo upload, in-game roster enforcement, team avatars, network monitoring), a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
+Enterprise partners also get team registration, Swiss, elimination, GSL and round robin stages with automatic progression, leaderboards, coach tablets, server configs, the SwissBot server plugin (demo upload, in-game roster enforcement, team avatars, network monitoring), a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
 
 ## Used by
 
@@ -40,11 +40,12 @@ StarLadder (Budapest Major 2025), CCT, NODWIN Gaming, Elisa Esports, Relog Media
 | | eBot | MatchZy | Get5 | SwissBot |
 |---|---|---|---|---|
 | What it is | Self-hosted match bot and web panel | Plugin on each game server (CounterStrikeSharp) | SourceMod plugin | Hosted tournament platform |
-| CS2 | Community updates | Yes | No, CS:GO only | Built for CS2 |
+| CS2 | Yes, repository last changed in November 2023 | Yes | No, CS:GO only | Built for CS2 |
 | Your own servers | Yes | Yes | — | Yes, online and LAN |
 | Install | Panel, bot and database | Framework and plugin on every server | — | Nothing; add servers by RCON |
-| BO3 and BO5 | Often needs an admin between maps | One config per match | — | Next map loads by itself |
-| Map veto and brackets | Separate tools | Separate tools | — | Built in |
+| BO3 and BO5 | BO3, next map loads by itself. No BO5 | One config per match | — | Next map loads by itself |
+| Map veto | In the game chat | In the game chat | — | Veto rooms that start the match |
+| Brackets | None of its own, works with Toornament | Separate tool | — | For enterprise partners |
 | Price | Free, self-hosted | Free, open source | Free | €3 per map |
 
 More detail in [docs/comparison.md](docs/comparison.md).
@@ -53,7 +54,7 @@ More detail in [docs/comparison.md](docs/comparison.md).
 
 - [configs/tournament.cfg](configs/tournament.cfg): a complete CS2 tournament server config (MR12, overtime, timeouts, team damage, GOTV), with notes on loading it. Works with or without SwissBot.
 - [docs/server-requirements.md](docs/server-requirements.md): what a CS2 server needs to run matches with SwissBot.
-- [docs/comparison.md](docs/comparison.md): eBot, MatchZy, Get5 and SwissBot in detail.
+- [docs/comparison.md](docs/comparison.md): eBot, MatchZy, Get5, 5Stack, Auto Tournament and SwissBot in detail.
 - [docs/faq.md](docs/faq.md): short answers to common questions.
 
 ## Guides
