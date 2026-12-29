@@ -20,14 +20,14 @@ Both are whole platforms with brackets, map veto and matches, and you host them 
 
 ## SwissBot
 
-SwissBot is a hosted tournament platform. You add your own servers by RCON and save a match preset, and every new match and its veto room start from it. SwissBot then runs the whole series. Nothing to install or host. Brackets and team registration are built in.
+SwissBot is a hosted tournament platform. You add your own servers by RCON and save a match preset, and every new match and its veto room start from it. SwissBot then runs the whole series over RCON, with no plugin on the server. Nothing to install or host. Brackets and team registration are built in.
 
 ## Side by side
 
 | | eBot | MatchZy | SwissBot |
 |---|---|---|---|
 | What it is | Self-hosted bot and panel | Plugin on each server | Hosted platform with a panel |
-| Setup | Install panel, bot and database | Install CounterStrikeSharp and the plugin on every server | Add servers with their RCON details |
+| Setup | Install panel, bot and database | Install CounterStrikeSharp and the plugin on every server | Add servers with their RCON details, no plugin |
 | Game servers | Your own | Your own | Your own, online or LAN, no tunnels |
 | Starting matches | Create each match | Load a config per match | Create the match from a preset |
 | BO3 and BO5 | BO3, next map loads by itself. No BO5 | One config per match | Next map loads by itself |

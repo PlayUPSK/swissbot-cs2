@@ -1,6 +1,6 @@
 # Server requirements
 
-SwissBot runs matches on your own CS2 dedicated servers. It does not host game servers. Public access needs nothing installed on the server: SwissBot works through RCON.
+SwissBot runs matches on your own CS2 dedicated servers. It does not host game servers. Nothing is installed on the server, not even a plugin: SwissBot works through RCON and the server log.
 
 ## Checklist
 
@@ -18,9 +18,9 @@ SwissBot runs matches on your own CS2 dedicated servers. It does not host game s
 
 When the match is over, the server goes back to your `server.cfg`.
 
-## Enterprise: the SwissBot server plugin
+## Optional: the Enterprise server plugin
 
-Enterprise partners can install the SwissBot server plugin. It adds demo upload, in-game roster enforcement, team avatars and network monitoring (server frame time, tick rate and each player's ping). Public access does not use the plugin.
+Matches run in full without it. Enterprise partners can add the SwissBot server plugin to get more inside the game: team logos as avatars, roster names, players placed on the right side, only the rosters let in, demo upload, and network data (server frame time, tick rate and each player's ping). It is one file and needs neither Metamod nor CounterStrikeSharp.
 
 ## Not sure your server qualifies?
 
