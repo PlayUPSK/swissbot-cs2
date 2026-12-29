@@ -1,6 +1,6 @@
 # SwissBot: CS2 tournament automation and eBot replacement
 
-SwissBot is a hosted platform that runs CS2 matches on the servers an organiser already has, online or on LAN, from map veto to the final round. Your game servers stay yours, and there is no panel or database to install.
+SwissBot is a hosted platform that runs CS2 matches on the servers an organiser already has, online or on LAN, from map veto to the final round. Your game servers stay yours. There is no plugin, panel or database to install: SwissBot controls the servers over RCON.
 
 It is the modern eBot replacement. Tier 1 and tier 2 European tournament organisers have run their events on it for three years, and it was used at the Budapest Major 2025.
 
@@ -29,7 +29,23 @@ This repository holds public reference material for organisers: a tournament ser
 | Servers | Bring your own servers, LAN ready with no tunnels, a password per match, CSTV. |
 | Data | Match statistics and advanced metrics as rounds are played. |
 
-Enterprise partners also get leaderboards, coach tablets, server configs, the SwissBot server plugin (demo upload, in-game roster enforcement, team avatars, network monitoring), a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
+Enterprise partners also get leaderboards, coach tablets, server configs, the optional server plugin, a WebSocket event stream and REST API, TeamSpeak voice control, and account management with roles and an action log. These are not part of public access.
+
+## Does SwissBot need a plugin?
+
+No. SwissBot runs your matches over RCON, so there is nothing to install on your servers. An optional plugin for Enterprise partners adds team logos, roster names, demo upload and lag data.
+
+| | Without a plugin | With the optional Enterprise plugin |
+|---|---|---|
+| Map veto, ready check, knife round, pauses | Yes | Yes |
+| Round backups and round restore | Yes | Yes |
+| BO3 and BO5 series, brackets, statistics | Yes | Yes |
+| Team logos as player avatars, roster names in the game | No | Yes |
+| Players placed on the right side, only the rosters let in | No | Yes |
+| Demo upload to the match page | No | Yes |
+| Server load and every player's ping in the panel | No | Yes |
+
+The plugin is one file and needs neither Metamod nor CounterStrikeSharp.
 
 ## Used by
 
@@ -42,7 +58,7 @@ StarLadder (Budapest Major 2025), CCT, NODWIN Gaming, Elisa Esports, Relog Media
 | What it is | Self-hosted match bot and web panel | Plugin on each game server (CounterStrikeSharp) | SourceMod plugin | Hosted tournament platform |
 | CS2 | Yes, repository last changed in November 2023 | Yes | No, CS:GO only | Built for CS2 |
 | Your own servers | Yes | Yes | — | Yes, online and LAN |
-| Install | Panel, bot and database | Framework and plugin on every server | — | Nothing; add servers by RCON |
+| Install | Panel, bot and database | Framework and plugin on every server | — | Nothing, no plugin. Add servers by RCON |
 | BO3 and BO5 | BO3, next map loads by itself. No BO5 | One config per match | — | Next map loads by itself |
 | Map veto | In the game chat | In the game chat | — | Veto rooms that start the match |
 | Brackets | None of its own, works with Toornament | Separate tool | — | Built in |
@@ -60,6 +76,7 @@ More detail in [docs/comparison.md](docs/comparison.md).
 ## Guides
 
 - [How to run a CS2 tournament on your own servers](https://swissbot.eu/guides/run-a-cs2-tournament/)
+- [CS2 server plugins: setup, updates, and matches without them](https://swissbot.eu/guides/cs2-server-plugins/)
 - [CS2 tournament server config, explained](https://swissbot.eu/guides/cs2-tournament-server-config/)
 - [CS2 match admin commands](https://swissbot.eu/guides/cs2-match-admin-commands/)
 - [GOTV setup for CS2 tournaments](https://swissbot.eu/guides/cs2-gotv-setup/)

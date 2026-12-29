@@ -13,7 +13,7 @@ Yes. It runs matches over RCON on your own servers, as eBot does, and adds BO5 s
 No. SwissBot connects to the CS2 servers you already run. You keep full control of your infrastructure.
 
 **Do I need to install a plugin?**
-No. Public access works with the RCON details of your servers. The SwissBot server plugin is reserved for enterprise partners.
+No. SwissBot runs your matches over RCON, so there is nothing to install on your servers. An optional plugin for Enterprise partners adds team logos, roster names, demo upload and lag data.
 
 **Does it work at LAN events?**
 Yes. LAN servers need no tunnels or special network setup, and enterprise partners can put a coach tablet on every team's desk.
