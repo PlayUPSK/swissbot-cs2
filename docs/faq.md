@@ -18,6 +18,15 @@ No. SwissBot runs your matches over RCON, so there is nothing to install on your
 **Does it work at LAN events?**
 Yes. LAN servers need no tunnels or special network setup, and enterprise partners can put a coach tablet on every team's desk.
 
+**Can matches start by themselves?**
+Yes. Switch it on for a season, and its matches start 5 to 60 minutes before their planned time. The players join and type `!ready`.
+
+**What happens when a player drops or a server crashes?**
+SwissBot shows it on the match page and can alarm your staff on Discord or Telegram. An admin then decides whether to pause, restart the round or bring the match back. See [Match day with SwissBot](match-day.md).
+
+**Does SwissBot forfeit a late team automatically?**
+No. It runs a clock and shows who is missing. When the time is up, an admin gives more time or gives the map to the other team.
+
 **How much does it cost?**
 Public access costs €3 per map. Enterprise partners have their own agreement.
 

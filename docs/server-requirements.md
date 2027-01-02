@@ -10,6 +10,10 @@ SwissBot runs matches on your own CS2 dedicated servers. It does not host game s
 - **Outbound HTTP logging allowed.** SwissBot reads the match from the server's HTTP log stream. It adds its own log address over RCON when a match starts and removes it when the match ends. Log addresses you set yourself are left alone.
 - **A working `server.cfg`.** When a match ends, SwissBot runs `exec server.cfg` to return the server to your defaults. Keep anything you want between matches in that file.
 
+## Check a server
+
+Press **Check server** next to the server in the panel. It tests the connection, the RCON password and the log in about 15 seconds and tells you what to fix. Do it before the event and after every CS2 update. [More about match day](match-day.md)
+
 ## What SwissBot changes on a server during a match
 
 - The match rules from your match preset, applied on every map, so you do not load a tournament config by hand.
@@ -24,4 +28,4 @@ Matches run in full without it. Enterprise partners can add the SwissBot server 
 
 ## Not sure your server qualifies?
 
-Write to info@playup.sk with your host and setup.
+Add it in the panel and press **Check server**, or write to info@playup.sk with your host and setup.
