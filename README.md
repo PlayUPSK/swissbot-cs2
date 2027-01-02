@@ -19,19 +19,26 @@ It is hosted, so there is no panel or database to install. It needs no plugin on
 | Team registration | Captains send their roster, photos and logo through a link. You approve, and the team is created. |
 | Brackets | Swiss, single and double elimination, GSL and round robin. When both teams of a match are known, the match is created on a free server. |
 | Map veto | A veto room for BO1, BO3 and BO5. Captains open a link, no account needed. The match starts from the result. |
+| Automatic start | Matches start 5 to 60 minutes before their planned time. If something is missing, the panel says what. |
 | Match flow | Ready check, knife round or fixed sides, MR12 and overtime rules. In a BO2, BO3 or BO5 the next map loads by itself. |
 | Pauses | Tactical timeouts and technical pauses, counted for each team. |
 | Round restore | Every round is saved. Pick one and restore it with one click. |
-| Admin control | One live page per match with score, chat, server log, RCON console and forfeits. Move a match to another server and continue from the last round. |
-| Servers | Your own servers, online or on LAN with no tunnels. A password for each match, and CSTV. |
+| Admin control | One live page per match with score, chat, server log, RCON console and forfeits. Move a match to another server from the panel. |
+| Late teams | A clock runs and the game chat names the missing players. When it runs out, an admin decides. |
+| Dropped players | See who left, when, and whether there was damage. Pause or restart the round with one click. |
+| Player requests | A player types `.request` in the game chat, and it stays open in the panel until an admin takes it. |
+| Server rescue | If a game server crashes and restarts, bring the match back and load the last saved round. |
+| Servers | Your own servers, online or on LAN with no tunnels. Check connection, RCON password and logs before a match. A password for each match, and CSTV. |
 | Statistics | Kills, damage, KAST, trades and clutches as the rounds are played. |
-| Notifications | Match starts, results and pauses on Discord, Telegram or your own webhook. |
+| Notifications | Match starts, results and pauses on Discord, Telegram or your own webhook. Separate alarms for your staff when a player drops, a server goes down, a team is late or a server misses a CS2 update. |
+
+[Match day with SwissBot](docs/match-day.md) explains what happens when a team is late, a player drops or a server goes down.
 
 ## How it works
 
 1. **Connect your servers.** Add their address and RCON password in the panel. See the [server requirements](docs/server-requirements.md).
 2. **Build the season.** Add teams or open registration, choose the format, and save the match rules once.
-3. **Run match day.** Matches run on their own. Admins step in only for real problems.
+3. **Run match day.** Matches run on their own. Admins step in only for [real problems](docs/match-day.md).
 
 | Every match on one page | Map veto in the browser |
 |---|---|
@@ -97,6 +104,7 @@ Enterprise partners also get leaderboards, coach tablets, broadcast data, server
 SwissBot itself is closed source and hosted. This repository holds free reference material for organisers:
 
 - [configs/tournament.cfg](configs/tournament.cfg): a complete CS2 tournament server config (MR12, overtime, timeouts, team damage, GOTV), with [notes on loading it](configs/README.md). It works with or without SwissBot.
+- [docs/match-day.md](docs/match-day.md): automatic start, late teams, dropped players, server rescue and alarms.
 - [docs/server-requirements.md](docs/server-requirements.md): what a CS2 server needs to run matches with SwissBot.
 - [docs/comparison.md](docs/comparison.md): eBot, MatchZy, Get5, 5Stack, Auto Tournament and SwissBot in detail.
 - [docs/faq.md](docs/faq.md): short answers to common questions.
